@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Gallery</title>
+
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        .row {
+            display: flex;
+            justify-content: center;
+            margin-bottom: 30px;
+            margin-left: 10px;
+            margin-right: 10px;
+            gap: 10px;
+            
+
+        }
+
+        img {
+            width: 250px;
+            height: 150px;
+            padding: 20pv;
+            transition: transform 0.5s ease; /* Smooth effect */
+        }
+
+        /* Row 1 → Rotate on Hover */
+        .row1 img:hover {
+            transform: scale(2.4);
+        }
+
+        /* Row 2 → Scale on Hover */
+        .row2 img:hover {
+            transform: scale(1.2);
+        }
+    </style>
+</head>
+
+<body class="dark-theme">
+
+<nav class="navbar navbar-dark bg-dark">
+    <a class="navbar-brand" href="index.html">My Photography</a>
+</nav>
+
+<div class="container mt-3">
+    <h2 class="text-center">Gallery</h2>
+
+    <div class="row mt-4">
+
+        <!-- 6 Images -->
+        <div class="row row2"><img src="Images/img7.jpg" alt="Image 1" class="img-fluid"></div>
+        <div class="row row2"><img src="Images/img6.jpg" alt="Image 2" class="img-fluid"></div>
+        <div class="row row2"><img src="Images/img8.jpg" alt="Image 3" class="img-fluid"></div>
+        <div class="row row2"><img src="Images/img8.jpg" alt="Image 4" class="img-fluid"></div>
+        <div class="row row2"><img src="Images/img7.jpg" alt="Image 5" class="img-fluid"></div>
+        <div class="row row2"><img src="Images/img8.jpg" alt="Image 1" class="img-fluid"></div>
+        <div class="row row2"><img src="Images/img6.jpg" alt="Image 2" class="img-fluid"></div>
+        <div class="row row2"><img src="Images/img7.jpg" alt="Image 3" class="img-fluid"></div>
+        <div class="row row2"><img src="Images/img6.jpg" alt="Image 4" class="img-fluid"></div>
+        <div class="row row2"><img src="Images/img8.jpg" alt="Image 5" class="img-fluid"></div>
+
+
+
+
+    </div>
+</div>
+
+</head>
+
+</body>
+</html>

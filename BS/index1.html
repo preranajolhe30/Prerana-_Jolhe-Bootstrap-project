@@ -1,0 +1,132 @@
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>E-Commerce Website</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- Bootstrap 4 CSS -->
+  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+
+  <style>
+    body{
+      margin:0;
+      min-height:100vh;
+      background-color:#BAF0F1; /* Baby Pink - full page */
+    }
+
+    .navbar{
+      background-color:#343a40 !important;
+    }
+
+    .hero{
+      min-height:90vh;  /* full front section */
+      display:flex;
+      align-items:center;
+    }
+
+    .shoe-img{
+      width:350px;
+      max-width:100%;
+      box-shadow:0 15px 30px rgba(0,0,0,0.5);
+      border-radius:20px;
+      background:white;
+      padding:10px;
+    }
+
+    .form-card{
+      background:#fff;
+      padding:25px;
+      border-radius:15px;
+      box-shadow:0 10px 25px rgba(0,0,0,0.3);
+      width:100%;
+      max-width:350px;
+    }
+  </style>
+</head>
+<body>
+
+<!-- Navbar with Dropdown -->
+<nav class="navbar navbar-expand-lg navbar-dark">
+  <a class="navbar-brand" href="#">ShopNow</a>
+
+  <button class="navbar-toggler" data-toggle="collapse" data-target="#navMenu">
+    <span class="navbar-toggler-icon"></span>
+  </button>
+
+  <div class="collapse navbar-collapse" id="navMenu">
+    <ul class="navbar-nav mr-auto">
+      <li class="nav-item active">
+        <a class="nav-link" href="#">Home</a>
+      </li>
+
+      <!-- Dropdown -->
+      <li class="nav-item dropdown">
+        <a class="nav-link dropdown-toggle" href="#" data-toggle="dropdown">
+          Products
+        </a>
+        <div class="dropdown-menu">
+          <a class="dropdown-item" href="#">Shoes</a>
+          <a class="dropdown-item" href="#">Clothes</a>
+          <a class="dropdown-item" href="#">Watches</a>
+        </div>
+      </li>
+    </ul>
+
+    <div class="ml-auto">
+      <a class="btn btn-warning mr-2" data-toggle="collapse" href="#registerForm">Register</a>
+      <a class="btn btn-success" data-toggle="collapse" href="#loginForm">Login</a>
+    </div>
+  </div>
+</nav>
+
+<!-- Front Section -->
+<div class="container-fluid hero">
+  <div class="row w-100 align-items-center">
+
+    <!-- Left: Shoes Image -->
+    <div class="col-md-6 text-center">
+      <img 
+        src="https://images.unsplash.com/photo-1600185365483-26d7a4cc7519?auto=format&fit=crop&w=500&q=80"
+        class="shoe-img"
+        alt="Black Shoes" height="200" width="200">
+    </div>
+
+    <!-- Right: Forms -->
+    <div class="col-md-6 d-flex justify-content-center">
+
+      <!-- Register Form -->
+      <div class="collapse form-card" id="registerForm">
+        <h3>Register</h3>
+        <form>
+          <input type="text" class="form-control mb-3" placeholder="Name">
+          <input type="email" class="form-control mb-3" placeholder="Email">
+          <input type="password" class="form-control mb-3" placeholder="Password">
+          <button class="btn btn-primary btn-block">Register</button>
+        </form>
+        <p class="text-center mt-3">
+          Already have an account?
+          <a data-toggle="collapse" href="#loginForm">Login here</a>
+        </p>
+      </div>
+
+      <!-- Login Form -->
+      <div class="collapse form-card" id="loginForm">
+        <h3>Login</h3>
+        <form>
+          <input type="email" class="form-control mb-3" placeholder="Email">
+          <input type="password" class="form-control mb-3" placeholder="Password">
+          <button class="btn btn-success btn-block">Login</button>
+        </form>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<!-- Bootstrap JS (REQUIRED for dropdown and collapse) -->
+<script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js"></script>
+<script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+
+</body>
+</html>
